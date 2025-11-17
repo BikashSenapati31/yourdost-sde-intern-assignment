@@ -1,16 +1,49 @@
-# React + Vite
+# YourDOST SDE Intern Assignment - User Directory
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Overview
+This is a React project built with Vite for the YourDOST SDE Intern assignment.  
+It fetches user data from [Reqres API](https://reqres.in/api/users) and displays it in a responsive table.
 
-Currently, two official plugins are available:
+The main purpose of this project is to demonstrate **React skills, handling API data, implementing search, sort, filter, pagination, and responsive design**.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## Features
+- **Search** users by first name, last name, or email
+- **Sort** users by first name or email
+- **Filter** users by email domain or first letter of first name
+- **Pagination** to navigate multiple pages of users
+- **Fully responsive layout** for mobile and desktop
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## Setup Instructions
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. **Clone the repository**
+
+```bash
+git clone https://github.com/BikashSenapati31/yourdost-sde-intern-assignment.git
+cd user-directory
+
+Install dependencies
+
+npm install
+
+Run the app locally
+
+npm run dev
+
+
+Notes
+
+This project uses the free API https://reqres.in/api/users — no API key required.
+
+The app is fully responsive and works on mobile and desktop screens.
+
+No external UI frameworks or spinners were added to keep the project simple and lightweight.
+
+Pagination handles multiple pages from the API correctly.
+
+Search, sort, and filter functionality works seamlessly with API data.
+
+Tested on both desktop and mobile screens for usability.
